@@ -1,0 +1,42 @@
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 100px;
+  background: var(--warning-soft);
+  border: 1px solid transparent;
+  transition: all var(--transition);
+  cursor: default;
+}
+
+.atRisk {
+  animation: atRiskPulse 2s ease-in-out infinite;
+  border-color: var(--warning);
+}
+
+@keyframes atRiskPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(245,158,11,0.3); }
+  50% { box-shadow: 0 0 0 4px rgba(245,158,11,0.1); }
+}
+
+.fire {
+  display: inline-block;
+  font-size: 14px;
+  animation: flicker 1.5s ease-in-out infinite;
+}
+
+@keyframes flicker {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.05) rotate(-2deg); }
+  50% { transform: scale(1.1) rotate(1deg); }
+  75% { transform: scale(1.03) rotate(-1deg); }
+}
+
+.count {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--warning);
+  font-variant-numeric: tabular-nums;
+  font-family: var(--mono);
+}

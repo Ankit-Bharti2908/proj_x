@@ -1,0 +1,31 @@
+.xpToast {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  z-index: 99;
+  padding: 6px 16px;
+  background: linear-gradient(135deg, var(--accent), #a78bfa);
+  border-radius: 100px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--mono);
+  animation: xpFloat 1.6s ease forwards;
+  pointer-events: none;
+  box-shadow: 0 4px 12px rgba(99,102,241,0.3);
+}
+
+@keyframes xpFloat {
+  0% { opacity: 0; transform: translateY(8px) scale(0.9); }
+  15% { opacity: 1; transform: translateY(0) scale(1); }
+  75% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-16px) scale(0.95); }
+}
+
+@media (max-width: 768px) {
+  .xpToast {
+    bottom: 70px;
+    right: 12px;
+    font-size: 12px;
+  }
+}
